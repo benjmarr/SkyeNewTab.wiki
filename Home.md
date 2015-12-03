@@ -13,3 +13,5 @@ Todo list:
 - Disable social media links
 - Custom social media links
 - Custom quotes
+- Custom font sizes
+- Custom font colours

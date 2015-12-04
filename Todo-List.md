@@ -1,3 +1,4 @@
+![Skye Logo](http://benandy.github.io/skye/content/logoNoback.jpg)
 - Add custom background options
 - Add custom theme options
 - Custom date alerts

@@ -1,0 +1,5 @@
+![Skye Logo](http://benandy.github.io/skye/content/logoNoback.jpg)
+##**Credit**
+
+- Credit to [unsplash.com](https://unsplash.com) for providing me with background images to use.
+- Credit to [Tekon (George)](https://twitter.com/Tekon_) for creating the Skye logo.

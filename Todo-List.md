@@ -12,3 +12,5 @@
 - Custom font sizes
 - Custom font colours
 - 24 hour time option
+
+[<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

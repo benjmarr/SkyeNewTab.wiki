@@ -1,4 +1,4 @@
-![Skye Logo](http://benandy.github.io/skye/content/logoNoback.jpg)
+![Skye Logo](http://BenAndy.github.io/skye/content/logoNoback.png)
 ##**Credit**
 
 - Credit to [unsplash.com](https://unsplash.com) for providing me with background images to use.

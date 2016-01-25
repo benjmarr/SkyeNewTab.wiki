@@ -1,4 +1,4 @@
-![Skye Logo](http://benandy.github.io/skye/content/logoNoback.jpg)
+![Skye Logo](http://BenAndy.github.io/skye/content/logoNoback.png)
 ##**Requirements**
 
 - Latest version of Google Chrome (Browser should update automatically).

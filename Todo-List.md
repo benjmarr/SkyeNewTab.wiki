@@ -13,6 +13,5 @@
 - Custom font sizes 
 - Custom font colours
 - 24 hour time option
-- Reset to default setting button
 
 [<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

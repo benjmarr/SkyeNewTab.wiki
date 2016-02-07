@@ -7,7 +7,6 @@
 - Cookie update alerts
 - Disable date alerts option
 - Disable welcome message option
-- Disable social media links option
 - Custom social media links
 - Custom quotes
 - Custom font sizes 

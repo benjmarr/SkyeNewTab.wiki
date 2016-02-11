@@ -12,5 +12,6 @@
 - Custom font sizes 
 - Custom font colours
 - 24 hour time option
+- Add a "grayscale()" method
 
 [<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

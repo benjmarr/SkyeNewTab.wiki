@@ -13,5 +13,6 @@
 - Custom font colours
 - 24 hour time option
 - Fix icon visibility options & options menu opacity
+- Fix icon click links 
 
 [<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

@@ -1,4 +1,3 @@
-![Skye Logo](http://BenAndy.github.io/skye/content/logoNoback.png)
 ## **Todo list**
 
 - Add custom background options

@@ -6,5 +6,6 @@
 - Custom social media links
 - 24 hour time option
 - oldCookies.js for Skye 2.0
+- Create a changelog
 
 [<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

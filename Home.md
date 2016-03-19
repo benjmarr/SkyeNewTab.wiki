@@ -1,2 +1,3 @@
-!Welcome to the Skye New Tab wiki!
+Welcome to the Skye New Tab wiki!
+
 Replace your boring, default new tab page with a more modern and slick looking page! This page features the time, date, date alerts (for dates such as Christmas and New years), multiple background images - with a grayscale background option, social media icons, inspirational quotes, a timer, social media links and keyboard shortcuts! Background images and quotes are updated every ten days.

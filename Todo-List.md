@@ -2,16 +2,9 @@
 ## **Todo list**
 
 - Add custom background options
-- Add custom theme options
-- Custom date alerts
 - Cookie update alerts
-- Disable date alerts option
 - Disable welcome message option
 - Custom social media links
-- Custom quotes
-- Custom font sizes 
-- Custom font colours
 - 24 hour time option
-- Add a "visibility()" method
 
 [<< Back home](https://github.com/BenAndy/SkyeNewTab/wiki)

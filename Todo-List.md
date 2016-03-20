@@ -2,7 +2,6 @@
 
 - Add custom background options
 - Cookie update alerts
-- Disable welcome message option
 - Custom social media links
 - 24 hour time option
 
